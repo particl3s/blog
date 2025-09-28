@@ -1,0 +1,10 @@
+googleAnalytics = "G-8QGQ8GDXVT"
+baseURL = "https://particl3s.xyz/"
+languageCode = "en-us"
+title = "particl3s.xyz"
+
+theme = "book"
+
+
+[params]
+BookTheme = 'light'
